@@ -241,14 +241,14 @@ sup { top: -.5em; }
 a {
   color: $link-color;
   text-decoration: $link-decoration;
-  text-decoration-thickness: $link-decoration-thickness;
+  text-decoration-color: rgba(68, 138, 255, 0.25);
   text-underline-offset: $link-underline-offset;
   @include transition(text-decoration-color 0.1s ease-in-out);
 
   &:hover {
     color: $link-hover-color;
     text-decoration: $link-hover-decoration;
-    text-decoration-thickness: $link-hover-decoration-thickness;
+    text-decoration-color: $link-hover-color;
   }
 }
 
