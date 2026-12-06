@@ -102,8 +102,8 @@ to search for a repeatable and scalable business model.</dd>
 Boykins, "Do Work" works as a self motivator, to motivating your friends.</dd>
 
 <dt>Do It Live</dt>
-<dd>I'll let Bill O'Reilly will <a title="We'll Do It Live"
-href="https://www.youtube.com/watch?v=O_HyZ5aW76c">explain</a> this one.</dd>
+<dd>I'll let Bill O'Reilly <a title="We'll Do It Live"
+href="https://www.youtube.com/watch?v=vu2NK5REvWM">explain</a> this one.</dd>
 </dl>
 
 ## Unordered Lists (Nested)
