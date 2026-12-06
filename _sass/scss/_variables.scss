@@ -128,9 +128,12 @@ $body-text-align:         null !default;
 // Style anchor elements.
 
 $link-color:              theme-color("primary") !default;
-$link-decoration:         none !default;
+$link-decoration:         underline !default;
+$link-decoration-thickness: 1px !default;
 $link-hover-color:        darken($link-color, 15%) !default;
 $link-hover-decoration:   underline !default;
+$link-hover-decoration-thickness: 2px !default;
+$link-underline-offset:   4px !default;
 
 // Paragraphs
 //

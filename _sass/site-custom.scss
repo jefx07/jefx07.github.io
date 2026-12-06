@@ -53,7 +53,8 @@ abbr[title] {
 // Blockquotes
 blockquote {
   padding: ($spacer / 2) $spacer;
-  @include font-size($blockquote-font-size);
+  //@include font-size($blockquote-font-size);
+  font-size: 1.25rem;
   border-left: $blockquote-border-width solid $blockquote-border-color;
 
   p,
@@ -78,6 +79,7 @@ blockquote {
 code {
   padding: $code-padding-y $code-padding-x;
   background-color: $code-bg;
+  font-size: 1rem;
   @include border-radius($border-radius);
 }
 
@@ -93,6 +95,9 @@ kbd {
   }
 }
 
+pre code {
+  font-size: 1rem;
+}
 
 // Make ALL images responsive
 img {
@@ -365,7 +370,7 @@ img {
     color: $gray-600;
 
     &:hover {
-      color: $link-hover-color;
+      //color: $link-hover-color;
     }
   }
 }
